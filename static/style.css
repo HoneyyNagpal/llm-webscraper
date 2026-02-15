@@ -1,0 +1,194 @@
+/* Global Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f4f4f4;
+    color: #333;
+    display: flex;
+    justify-content: center; /* Center content horizontally */
+    align-items: flex-start; /* Align to the top */
+    min-height: 100vh; /* Allow vertical scrolling */
+    overflow-x: hidden; /* Disable horizontal scrolling */
+    padding: 0;
+    margin: 0;
+}
+
+/* Full Width Hero Section */
+.hero {
+    background: linear-gradient(135deg, #4e73df, #1e3d8c); /* Blue gradient background */
+    width: 100%; /* Full screen width */
+    height: 400px; /* Fixed height for hero section */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    text-align: center;
+    padding: 0 2rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Hero Heading */
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    letter-spacing: 2px;
+}
+
+/* Hero Subtext */
+.hero p {
+    font-size: 1.2rem;
+    margin-top: 1rem;
+}
+
+/* Main Container for Form and Summary */
+.container {
+    position: relative;
+    width: 80%; /* Make container responsive */
+    max-width: 900px; /* Max width for container */
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    margin-top: -50px; /* Slight overlap with hero section */
+    z-index: 1;
+}
+
+/* Container Heading */
+.container h2 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #1e3d8c; /* Dark blue */
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+/* Form Styling */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+input[type="url"] {
+    padding: 1rem;
+    background-color: #f1f1f1;
+    color: #333;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    outline: none;
+    transition: 0.3s ease;
+    width: 100%; /* Make the input take up full width */
+}
+
+input[type="url"]:focus {
+    border-color: #4e73df; /* Blue focus border */
+    background-color: #fff;
+}
+
+button {
+    padding: 1rem;
+    background-color: #4e73df;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%; /* Make the button take up full width */
+}
+
+button:hover {
+    background-color: #2e59d9; /* Darker blue on hover */
+}
+
+button:active {
+    background-color: #1e3d8c; /* Dark blue on click */
+}
+
+/* Full-width Summary Section */
+#summary {
+    background: #fafafa;
+    padding: 2rem;
+    border-radius: 8px;
+    border-left: 6px solid #4e73df;
+    margin-top: 2rem;
+    color: #333;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    width: 100%; /* Make summary take full width of its parent */
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    transform: translateY(50px);
+    animation: fadeIn 1s forwards;
+}
+
+/* Heading inside Summary */
+#summary h2 {
+    color: #4e73df;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+/* Fade-In Animation */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .container {
+        width: 90%;
+        padding: 1.5rem;
+    }
+
+    input[type="url"] {
+        font-size: 1rem;
+    }
+
+    button {
+        font-size: 1rem;
+    }
+
+    #summary {
+        width: 100%;
+    }
+    /* Hero Heading */
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-top: 10; /* Increased margin to move the heading down */
+    margin-bottom: 1rem;
+    letter-spacing: 2px;
+}
+
+}
+

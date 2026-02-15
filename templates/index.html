@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Summarizer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🌐 Web Page Summarizer</h1>
+        <form action="/summarize" method="post">
+            <input type="url" name="url" placeholder="Enter a URL" required>
+            <button type="submit">Summarize</button>
+        </form>
+
+        {% if error %}
+            <p class="error">❌ {{ error }}</p>
+        {% endif %}
+
+        {% if sections %}
+            <div class="summary-box">
+                <h2>✅ Summary of {{ url }}</h2>
+                {% for heading, content in sections.items() %}
+                    <h3>{{ heading }}</h3>
+                    <p>{{ content }}</p>
+                {% endfor %}
+            </div>
+        {% endif %}
+    </div>
+</body>
+</html>
